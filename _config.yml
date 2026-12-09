@@ -1,0 +1,5 @@
+title: Muhammad Abdul Salam | Math & AI Lab
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-optional-front-matter
+
